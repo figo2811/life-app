@@ -1,0 +1,33 @@
+{
+  "areas": {
+    "haozhe": {
+      "label": "丁浩哲学习与健康",
+      "goal": "中考690分 → 渝北八中/一中本部",
+      "items": [
+        {"id": 1, "title": "政史语提分", "target": "+34", "progress": "待启动", "status": "active", "notes": []},
+        {"id": 2, "title": "理化英提分", "target": "+21", "progress": "待启动", "status": "active", "notes": []},
+        {"id": 3, "title": "数学保持优势", "target": "保持137+", "progress": "待启动", "status": "active", "notes": []},
+        {"id": 4, "title": "体育满分保持", "target": "50分", "progress": "已满分", "status": "active", "notes": []},
+        {"id": 5, "title": "心理状态关注", "target": "稳定", "progress": "待启动", "status": "active", "notes": []}
+      ]
+    },
+    "health": {
+      "label": "家人健康",
+      "items": [
+        {"id": 1, "title": "飞哥年度体检", "progress": "待安排", "status": "active", "notes": []},
+        {"id": 2, "title": "妻子健康", "progress": "待跟进", "status": "active", "notes": []},
+        {"id": 3, "title": "浩哲高强度学习身体状态", "progress": "待跟进", "status": "active", "notes": []},
+        {"id": 4, "title": "双方老人健康", "progress": "待跟进", "status": "active", "notes": []}
+      ]
+    },
+    "career": {
+      "label": "职业发展",
+      "items": [
+        {"id": 1, "title": "当前TVM降本目标", "progress": "待更新", "status": "active", "notes": []},
+        {"id": 2, "title": "重点项目节点", "progress": "待更新", "status": "active", "notes": []},
+        {"id": 3, "title": "晋升/发展机会", "progress": "待跟进", "status": "active", "notes": []},
+        {"id": 4, "title": "团队管理", "progress": "待跟进", "status": "active", "notes": []}
+      ]
+    }
+  }
+}

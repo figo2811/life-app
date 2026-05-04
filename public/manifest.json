@@ -1,0 +1,14 @@
+{
+  "name": "飞哥·生命罗盘",
+  "short_name": "生命罗盘",
+  "description": "丁浩哲学习、家人健康、职业发展三大面跟踪器",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "any",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
