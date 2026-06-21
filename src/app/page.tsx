@@ -169,6 +169,9 @@ export default function Home() {
             </p>
           </div>
           <div className="flex gap-1">
+            <a href="/wc2026" className="rounded-full px-3 py-1.5 text-xs font-medium text-green-600 bg-green-50 transition-colors hover:bg-green-100">
+              ⚽ 世界杯
+            </a>
             <button onClick={handleExport} className="rounded-full px-3 py-1.5 text-xs font-medium text-gray-500 transition-colors hover:bg-gray-100" title="导出 JSON">
               导出
             </button>
